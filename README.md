@@ -84,3 +84,12 @@ The Python agent runs locally.
 ## Reference
 
 [Hugging Face Agents Course](https://huggingface.co/learn/agents-course/unit4/hands-on)
+
+## Certification
+
+**Hugging Face Agents Course — Certificate of Excellence**
+
+Final project covering AI agents, tool calling, LangGraph
+workflows, multimodal processing and GAIA benchmark evaluation.
+
+[View Certificate](https://drive.google.com/file/d/1m9NKYnz6UrKDOxVgsHUmqZZONA4B2Nux/view?usp=sharing)
